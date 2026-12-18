@@ -1,4 +1,4 @@
-# Hi, I'm Amrita Singh 👋
+ # Hi, I'm Amrita Singh 👋
 
 BBA (General) student at **Bhawanipur Global Campus**, currently in a 4-year programme.
 
